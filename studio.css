@@ -41,3 +41,6 @@
 .feature-tile p{color:#baadbb;font-size:13px;line-height:1.65;margin:0}
 @media(max-width:900px){.project-detail-intro{padding:25px 22px}.project-detail h1{font-size:31px}}
 @media(max-width:650px){.project-detail-nav .eyebrow{display:none}.project-detail-hero{grid-template-columns:1fr}.project-detail-cover{height:auto;aspect-ratio:16/9}.project-detail-intro{padding:22px 18px}.project-detail h1{font-size:30px}.project-detail-intro p{font-size:14px}.project-detail-body{padding:22px 17px;margin-top:16px}.project-detail-body h2{font-size:22px}.project-features{grid-template-columns:1fr}.feature-tile{padding:15px 16px}.project-detail-intro .btn{font-size:12px;padding:10px 12px}}
+
+/* Launcher preview and a persistent development disclaimer. */
+.launcher-download-note{font-size:12px!important;color:#d9ab70!important;line-height:1.55!important;margin:13px 0 0!important}.project-detail-intro .btn:disabled{opacity:.55;cursor:not-allowed}
