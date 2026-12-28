@@ -1,5 +1,27 @@
 [
   {
+    "id": "elyra-project",
+    "date": "2026-12-28",
+    "title": "Elyra — мод для Hypixel SkyBlock",
+    "summary": "Новый проект ATRIUM Studio: переработанный игровой интерфейс, каталог предметов, маячки и инструменты для Minecraft.",
+    "cover": "assets/elyra-cover.webp",
+    "body": [
+      "Elyra — клиентский мод для Minecraft 26.3 на Fabric. Его задача — сделать игру в Hypixel SkyBlock удобнее и объединить полезные инструменты в едином визуальном стиле.",
+      "Проект включает собственный HUD, каталог предметов и рецептов, закладки, информацию о рынке, карту Crystal Hollows, систему маячков и панели добычи.",
+      "На GitHub представлено подробное описание проекта, техническая информация и реальные скриншоты."
+    ],
+    "links": [
+      {
+        "label": "Репозиторий Elyra",
+        "url": "https://github.com/cookiiekomori/elyra-hypixel-skyblock-mod"
+      },
+      {
+        "label": "Сервер поддержки ATRIUM",
+        "url": "https://discord.gg/ZSUpv25GRz"
+      }
+    ]
+  },
+  {
     "id": "rabbit-party-036",
     "date": "2026-12-28",
     "title": "Rabbit Party 0.3.6",
