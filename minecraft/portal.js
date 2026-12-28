@@ -24,3 +24,11 @@ async function monitoring(){
 monitoring();
 const tabs=[...document.querySelectorAll("[data-auth-tab]")];
 for(const tab of tabs)tab.addEventListener("click",()=>{const registration=tab.dataset.authTab==="register";for(const t of tabs){const active=t===tab;t.classList.toggle("active",active);t.setAttribute("aria-pressed",String(active))}document.querySelector("#auth-title").textContent=registration?"Создать аккаунт":"Вход в аккаунт";document.querySelector("#auth-subtitle").textContent=registration?"Присоединяйся к сообществу ATRIUM.":"Твой профиль, история и возможности ATRIUM.";for(const field of document.querySelectorAll("[data-register-field]"))field.hidden=!registration;document.querySelector("#auth-submit").textContent=registration?"Зарегистрироваться":"Войти";document.querySelector(".forgot").hidden=registration});
+
+
+// The portal is a Minecraft project of ATRIUM Studio; the footer identifies the studio.
+const studioFooter=document.querySelector(".footer .brand");
+const studioLink=[...document.querySelectorAll(".footer-links a")].find(a=>a.textContent.trim()==="ATRIUM Studio");
+if(studioFooter){const subtitle=studioFooter.querySelector("small");if(subtitle)subtitle.textContent="STUDIO";studioFooter.setAttribute("aria-label","ATRIUM Studio");if(studioLink)studioFooter.href=studioLink.href;}
+const studioCopyright=document.querySelector(".footer-inner > div:first-child > p");
+if(studioCopyright)studioCopyright.textContent="© 2026 ATRIUM Studio. Все права защищены.";
