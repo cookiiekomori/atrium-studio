@@ -1,0 +1,78 @@
+[
+  {
+    "id": "rabbit-party-036",
+    "date": "2026-12-28",
+    "title": "Rabbit Party 0.3.6",
+    "summary": "Игровой зал теперь связан с сайтом ATRIUM Studio.",
+    "cover": "assets/rabbit-party-036.webp",
+    "body": [
+      "В главном меню Rabbit Party появилась кликабельная подпись by ATRIUM Studio. Она открывает официальный сайт команды и позволяет познакомиться с другими проектами.",
+      "Игровые механики, режимы и звуки остались без изменений. Ссылка работает в обычном браузере и использует команду внешней ссылки Discord внутри Activity."
+    ],
+    "links": [
+      {
+        "label": "Играть в Rabbit Party",
+        "url": "https://rabbit-party-atrium.twc1.net/"
+      }
+    ]
+  },
+  {
+    "id": "studio-launch",
+    "date": "2026-12-28",
+    "title": "Открытие сайта ATRIUM Studio",
+    "summary": "Все проекты команды собраны в одном месте: Akki, Rabbit Party и ATRIUM Embed Editor.",
+    "cover": "assets/studio-launch.webp",
+    "body": [
+      "ATRIUM Studio получила собственный сайт. Теперь можно познакомиться с проектами команды, перейти к каждому инструменту и следить за новостями студии.",
+      "ATRIUM Studio объединяет разработку, дизайн и Discord-сообщество под общим брендом. Проекты сохраняют собственные названия и назначение."
+    ],
+    "links": [
+      {
+        "label": "Наши проекты",
+        "url": "#projects"
+      }
+    ]
+  },
+  {
+    "id": "embed-editor",
+    "date": "2026-12-28",
+    "title": "ATRIUM Embed Editor",
+    "summary": "Бесплатный веб-редактор Discord-сообщений с шаблонами и живым предпросмотром.",
+    "cover": "assets/embed-editor.webp",
+    "body": [
+      "ATRIUM Embed Editor доступен в браузере без установки и регистрации. Редактор позволяет создавать сообщения с несколькими Embed-карточками, менять цвет, изображения, поля и подписи.",
+      "Готовые сообщения можно сохранить в виде JSON, импортировать или отправить напрямую через входящий вебхук Discord. Черновики и собственные шаблоны остаются в браузере."
+    ],
+    "links": [
+      {
+        "label": "Открыть редактор",
+        "url": "https://cookiiekomori.github.io/atrium-studio-discord-embed-editor/"
+      },
+      {
+        "label": "Репозиторий",
+        "url": "https://github.com/cookiiekomori/atrium-studio-discord-embed-editor"
+      }
+    ]
+  },
+  {
+    "id": "rabbit-party-035",
+    "date": "2026-12-28",
+    "title": "Rabbit Party 0.3.5",
+    "summary": "Обновление игрового зала: улучшения мини-игр и новые звуки.",
+    "cover": "assets/rabbit-party.webp",
+    "body": [
+      "Rabbit Party — игровой зал ATRIUM Arcade. В обновлении 0.3.5 появились улучшения мини-игр, звуки победы и поражения и зацикленная фоновая музыка.",
+      "Играть можно самостоятельно или с друзьями, в браузере и через Discord Activity. Фоновая музыка регулируется отдельно от звуковых эффектов."
+    ],
+    "links": [
+      {
+        "label": "Играть в браузере",
+        "url": "https://rabbit-party-atrium.twc1.net/"
+      },
+      {
+        "label": "Играть в Discord",
+        "url": "https://discord.com/activities/1193474815655411782?link_id=0-1586928242907021594"
+      }
+    ]
+  }
+]

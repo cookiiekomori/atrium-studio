@@ -14,4 +14,9 @@ ATRIUM Studio — независимая команда, создающая бо
 
 ATRIUM Studio is an independent team creating bots, games and tools for Discord communities.
 
+## Новости / News
+Записи находятся в [news.json](news.json). Новость содержит уникальный `id`, дату `YYYY-MM-DD`, заголовок, краткое описание, текст, обложку и ссылки. На главной странице показываются три последние записи.
+
+Edit [news.json](news.json) to publish a news entry. Give it a unique id, ISO date, title, summary, paragraphs, cover and links. The homepage automatically shows the latest three; the news view displays all entries.
+
 © 2026 ATRIUM Studio.
