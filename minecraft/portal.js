@@ -32,3 +32,23 @@ const studioLink=[...document.querySelectorAll(".footer-links a")].find(a=>a.tex
 if(studioFooter){const subtitle=studioFooter.querySelector("small");if(subtitle)subtitle.textContent="STUDIO";studioFooter.setAttribute("aria-label","ATRIUM Studio");if(studioLink)studioFooter.href=studioLink.href;}
 const studioCopyright=document.querySelector(".footer-inner > div:first-child > p");
 if(studioCopyright)studioCopyright.textContent="© 2026 ATRIUM Studio. Все права защищены.";
+
+const addressButton = document.querySelector("[data-copy-address]");
+if (addressButton) {
+  const address = document.getElementById("hypixel-address");
+  const originalLabel = addressButton.textContent;
+  let resetLabel;
+  addressButton.hidden = false;
+  addressButton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(address.textContent.trim());
+      addressButton.textContent = "Скопировано";
+    } catch {
+      const selection = window.getSelection();
+      selection.selectAllChildren(address);
+      addressButton.textContent = "Скопируй выделенный адрес";
+    }
+    clearTimeout(resetLabel);
+    resetLabel = setTimeout(() => addressButton.textContent = originalLabel, 3000);
+  });
+}

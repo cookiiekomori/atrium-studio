@@ -16,3 +16,31 @@
 @media(max-width:650px){html{scroll-padding-top:110px}.header-inner{padding:10px 14px 7px;min-height:94px}.brand-icon{width:35px;height:35px;border-radius:10px}.brand-icon img{width:21px;height:23px}.brand{gap:8px}.brand strong{font-size:19px;letter-spacing:1.2px}.brand small{font-size:8px;letter-spacing:1.8px;margin-top:4px}.header-actions{gap:6px}.header-actions .button{padding:8px 10px;font-size:12px;min-height:36px;gap:5px}.header-actions .button svg{width:15px;height:15px}.download-desktop{display:none}.download-mobile{display:inline}.nav{justify-content:space-between;gap:1px}.nav a{font-size:12px;padding:7px 6px}.layout{display:flex;flex-direction:column;padding:23px 14px 34px;gap:23px}.main-column,.right-column{width:100%}.right-column{position:static;gap:12px}.page-heading{margin-bottom:19px}.page-heading h1{font-size:35px}.page-heading>p:not(.eyebrow){font-size:14px}.eyebrow{font-size:10px;letter-spacing:1.3px}.featured-news{min-height:382px;align-items:flex-end}.feature-art{height:230px;background-size:cover;background-position:center 40%;inset:0 0 auto}.featured-news::after{background:linear-gradient(0deg,#2b202d 0%,#2b202df8 27%,#2b202dde 52%,#28212a55 82%,#28212a20)}.featured-content{padding:17px 19px 22px;padding-top:164px}.featured-content h2{font-size:33px;margin:12px 0 10px}.featured-content p{margin-bottom:15px;font-size:14px}.news-meta{font-size:11px;gap:7px}.tag{font-size:11px;padding:4px 8px}.section-title{margin:24px 0 12px}.section-title h2{font-size:23px}.section-title span{font-size:11px}.news-grid,.vacancy-grid,.server-grid{grid-template-columns:1fr;gap:12px}.news-image{aspect-ratio:16/8}.card-copy{padding:16px}.card-copy h3{font-size:20px}.panel,.side-card{padding:17px}.rules-panel li{font-size:14px;gap:11px}.panel-head{gap:10px}.notice{padding:13px}.notice p{font-size:13px}.bottom-link{padding:15px;flex-direction:column;align-items:flex-start;gap:12px}.bottom-link .button{width:100%}.server-empty{padding:8px 0 0}.server-stats{gap:6px}.server-stats>div{padding:10px 9px}.server-stats small{font-size:11px}.contact{flex-wrap:wrap}.contact .button{margin:5px 0 0;width:100%}.contact>div{flex:1}.auth-card{padding:22px 17px}.article{padding:0}.article-content{padding:18px}.article-content h2{font-size:24px}.article-content p{font-size:15px}.article-cover{aspect-ratio:16/8}.footer-inner{flex-direction:column;padding:22px 18px;gap:15px}.footer-inner>div:last-child{text-align:left}.footer-links{justify-content:flex-start;gap:14px}.footer p{font-size:12px}}
 @media(max-width:350px){.header-inner{padding-left:10px;padding-right:10px}.nav a{font-size:11px;padding:7px 4px}.header-actions .button{padding:8px}.header-actions .button svg{display:none}.brand strong{font-size:17px}.brand-icon{width:31px;height:31px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+/* Сборка и навигация по правилам */
+.rule-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:5px 16px;margin-bottom:16px}
+.rule-links a{padding:6px 0;color:var(--rose);font-weight:600;font-size:15px}
+.rule-links a:hover{text-decoration:underline}
+.rules-panel:target{border-color:#a05b72}
+.pack{margin-bottom:17px}
+.pack-title,.pack-address{display:flex;align-items:center;gap:14px}
+.pack-title h2,.server-list h2{margin:0;line-height:1.2}
+.pack-title .eyebrow{font-size:11px}
+.pack p,.pack ol,.server-list>p{color:#d4c8d1;margin:13px 0}
+.pack h3{margin:22px 0 0}
+.pack ol{padding-left:23px}
+.pack li{padding-left:5px;margin:6px 0}
+.pack li::marker{font-weight:bold;color:var(--rose)}
+.pack-address{justify-content:space-between;flex-wrap:wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.pack-address code{font-size:16px;user-select:all}
+.pack .pack-note{font-size:14px;color:var(--muted);margin:16px 0 0}
+.server-grid{margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr))}
+.server-card,.monitor-row{overflow-wrap:anywhere}
+@media(max-height:810px){.right-column{position:static}}
+@media(max-width:900px){html{scroll-padding-top:130px}.pack .server-stats strong{font-size:16px}.pack .server-stats>div{padding:10px 7px}.contact{flex-wrap:wrap}.contact>div{flex:1}.contact .button{width:100%;margin:0}}
+@media(max-width:480px),(min-width:651px) and (max-width:760px){
+ .pack-address .button,.pack .actions a{width:100%}
+ .pack-address{justify-content:center;gap:8px}
+ .pack-title h2{font-size:21px}
+ .pack-title .eyebrow{letter-spacing:1px;font-size:10px}
+ .pack ol,.pack>p{font-size:14px}
+}
