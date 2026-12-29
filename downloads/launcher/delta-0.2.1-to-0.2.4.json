@@ -1,0 +1,21 @@
+{
+  "payload": {
+    "schema": 1,
+    "base": {
+      "version": "0.2.1",
+      "size": 21603662,
+      "sha256": "c00b7a01da67dcc1eb577514363c2f6c22ac7fb46e94b2a7df014db3d1a47e70"
+    },
+    "target": {
+      "schema": 1,
+      "version": "0.2.4",
+      "size": 21628384,
+      "sha256": "10a1727f6792ea3e46cbf1347157f8d87feeebd948e2c6a93f3335c8159a6ae7"
+    },
+    "patch": {
+      "size": 6780148,
+      "sha256": "fdfac583b0345bfc723ce29e01a8eb5e706573301943e41fd7440a1154308ef4"
+    }
+  },
+  "signature": "UqnSGqGRqwlfF0TfffrN639vzyzosoIHXrWQJ7yBZmZF8VWBs6H7T9/QoIsxJPUNdRFUusJduGDNLhgtT6gsDw=="
+}
