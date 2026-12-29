@@ -1,9 +1,9 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.7",
-    "size": 21553422,
-    "sha256": "9aeba446c7f286e9ef9fe1951f96668d1f1ed78cf2632ee3950ded14b13a8594"
+    "version": "0.1.8",
+    "size": 21556026,
+    "sha256": "bfe3e9c02f1a437bfe5dc0c95ab0d9b4891f279114b41fa6542ae32a91c52525"
   },
-  "signature": "JmhXxNIWKmwOhj1HfzTl1gxM59HpWzsNUHcLDlOvotQLJyBQpj/WUuewrwoJi/lvu4SngMQgwF0rWgpLRTsHCQ=="
+  "signature": "SoRL/x2cpG69+E1VExv9+yiO9FvE/9xr3vgE3IBvJxM13xgm0jKQmxVeiX73Rk7Rxn3TOJzhOTIDgZPlhFjRBQ=="
 }
