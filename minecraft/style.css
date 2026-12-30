@@ -57,7 +57,7 @@
 .article-cover.world-image,.article-cover.launcher-image{aspect-ratio:2/1;background-size:contain;background-position:center;background-repeat:no-repeat;background-color:#18161b}
 .news-card[href="news/recruitment/"] .news-image,
 body:has(.article-content .actions a[href="../../vacancies/"]) .article-cover.world-image{background-image:url(recruitment-cover-v2.webp)}
-.news-card[href="news/welcome/"] .news-image,.article-cover.world-image{background-image:url(welcome-cover.webp)}
+.news-card[href="news/welcome/"] .news-image,.article-cover.world-image{background-image:url(welcome-cover-v2.webp)}
 body:has(.article-content .actions a[href="../../vacancies/"]) .article-cover.world-image{background-image:url(recruitment-cover-v2.webp)}
 .news-card[href="news/launcher/"] .news-image,.article-cover.launcher-image{background-image:url(launcher-news-cover-v2.webp)}
 .news-card[href="news/launcher/"] .news-rabbit,.news-card[href="news/launcher/"] .cover-label,
@@ -66,4 +66,8 @@ body:has(.article-content .actions a[href="../../vacancies/"]) .article-cover.wo
 
 /* Approved frame #8: keep the complete narrower 5:3 image. */
 .featured-news[href="news/recruitment/"] .feature-art,.news-card[href="news/recruitment/"] .news-image,.news-card[href="news/launcher/"] .news-image,.article-cover.launcher-image,body:has(.article-content .actions a[href="../../vacancies/"]) .article-cover.world-image{aspect-ratio:5/3}
+
+
+/* Complete the unified 5:3 news cover system. */
+.news-card[href="news/welcome/"] .news-image,.article-cover.world-image{aspect-ratio:5/3}
 
