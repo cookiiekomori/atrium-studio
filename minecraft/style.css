@@ -48,7 +48,7 @@
 /* Branded Minecraft news covers - preserve their full 2:1 frame on every viewport. */
 .featured-news[href="news/recruitment/"]{display:flex;flex-direction:column;align-items:stretch;min-height:0;background:#231f25}
 .featured-news[href="news/recruitment/"]::after{display:none}
-.featured-news[href="news/recruitment/"] .feature-art{position:relative;inset:auto;z-index:auto;width:100%;height:auto;aspect-ratio:2/1;background:#18161b url(recruitment-cover.webp) center/contain no-repeat;border-bottom:1px solid #443640}
+.featured-news[href="news/recruitment/"] .feature-art{position:relative;inset:auto;z-index:auto;width:100%;height:auto;aspect-ratio:2/1;background:#18161b url(recruitment-cover-v2.webp) center/contain no-repeat;border-bottom:1px solid #443640}
 .featured-news[href="news/recruitment/"] .featured-content{width:100%;padding:24px 28px}
 .featured-news[href="news/recruitment/"] .featured-content p{max-width:640px}
 .news-card[href="news/recruitment/"] .news-image,
@@ -56,10 +56,14 @@
 .news-card[href="news/launcher/"] .news-image,
 .article-cover.world-image,.article-cover.launcher-image{aspect-ratio:2/1;background-size:contain;background-position:center;background-repeat:no-repeat;background-color:#18161b}
 .news-card[href="news/recruitment/"] .news-image,
-body:has(.article-content .actions a[href="../../vacancies/"]) .article-cover.world-image{background-image:url(recruitment-cover.webp)}
+body:has(.article-content .actions a[href="../../vacancies/"]) .article-cover.world-image{background-image:url(recruitment-cover-v2.webp)}
 .news-card[href="news/welcome/"] .news-image,.article-cover.world-image{background-image:url(welcome-cover.webp)}
-body:has(.article-content .actions a[href="../../vacancies/"]) .article-cover.world-image{background-image:url(recruitment-cover.webp)}
-.news-card[href="news/launcher/"] .news-image,.article-cover.launcher-image{background-image:url(launcher-news-cover.webp)}
+body:has(.article-content .actions a[href="../../vacancies/"]) .article-cover.world-image{background-image:url(recruitment-cover-v2.webp)}
+.news-card[href="news/launcher/"] .news-image,.article-cover.launcher-image{background-image:url(launcher-news-cover-v2.webp)}
 .news-card[href="news/launcher/"] .news-rabbit,.news-card[href="news/launcher/"] .cover-label,
 .article-cover.launcher-image .news-rabbit,.article-cover.launcher-image .cover-label{display:none}
 @media(max-width:650px){.featured-news[href="news/recruitment/"] .featured-content{padding:18px}}
+
+/* Approved frame #8: keep the complete narrower 5:3 image. */
+.featured-news[href="news/recruitment/"] .feature-art,.news-card[href="news/recruitment/"] .news-image,.news-card[href="news/launcher/"] .news-image,.article-cover.launcher-image,body:has(.article-content .actions a[href="../../vacancies/"]) .article-cover.world-image{aspect-ratio:5/3}
+
